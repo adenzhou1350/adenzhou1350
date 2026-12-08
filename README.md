@@ -10,6 +10,7 @@
 
 | 想看什么 | 项目 | 可以做什么 |
 |---|---|---|
+| 给编程 Agent 找问题线索 | [Scout](https://github.com/adenzhou1350/scout) | 持续调查源码、Issue 和相关 PR，把线索交给编程 Agent 继续复现、验证和修复；从[中文快速开始](https://github.com/adenzhou1350/scout/blob/main/docs/quickstart.md)配置扫描范围、模型和预算 |
 | 低比特训练与压缩推理 | [Bonsai 风格量化教学](https://github.com/adenzhou1350/bonsai-qat-teaching) | 先在[浏览器里试三值打包](https://adenzhou1350.github.io/learn/bonsai-low-bit/#ternary-demo)，再看 CPU 检查、QAT 和单卡实验。[27B、35B、122B 权重与部署步骤](https://github.com/adenzhou1350/bonsai-qat-teaching/blob/main/docs/DEPLOYMENT.md)已公开；质量和验证范围见说明 |
 | 小模型如何选择动作 | [Jev 决策模型实战](https://github.com/adenzhou1350/jev-decision-teaching) | 先在 CPU 上试玩推箱子，再学习候选打分、训练与页面按钮选择；独立 Jev-style 教学实现 |
 | 用代码理解生成模型 | [minimind-diffusion](https://github.com/adenzhou1350/minimind-diffusion) | 用 PyTorch 学习掩码扩散，从小模型测试走到训练与采样；生成质量仍在探索 |
